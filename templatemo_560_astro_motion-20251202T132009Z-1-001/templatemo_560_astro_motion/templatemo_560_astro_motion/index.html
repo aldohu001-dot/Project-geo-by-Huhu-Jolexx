@@ -1,0 +1,468 @@
+\<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+  .fade-text {
+    opacity: 1;
+    transition: opacity 0.5s ease;
+  }
+  .fade-out {
+    opacity: 0;
+  }
+
+  /* Tombol Panah */
+  .arrow-about {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.3);
+    border: none;
+    color: white;
+    font-size: 32px;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 10;
+  }
+
+  .arrow-about:hover {
+    background: rgba(255,255,255,0.6);
+  }
+
+  .left-about {
+    left: -60px;
+  }
+
+  .right-about {
+    right: -60px;
+  }
+
+  .gallery-item {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+  }
+</style>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astro Motion by TemplateMo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/slick.css" type="text/css" /> 
+    <link rel="stylesheet" href="css/templatemo-style.css">
+
+</head>
+<body>
+  
+    <video autoplay muted loop id="bg-video">
+        <source src="video/bandung 2.mp4" type="video/mp4">
+    </video>
+
+    <div class="page-container">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-xs-12">
+            <div class="cd-slider-nav">
+              <nav class="navbar navbar-expand-lg" id="tm-nav">
+                <a class="navbar-brand" href="#">Project Geo</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-supported-content" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbar-supported-content">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                      <li class="nav-item selected">
+                        <a class="nav-link" aria-current="page" href="#0" data-no="1">Beranda</a>
+                        <div class="circle"></div>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#0" data-no="2">Galeri</a>
+                        <div class="circle"></div>
+                      </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#0" data-no="3">Technopolis</a>
+                        <div class="circle"></div>
+                      </li>
+                      <li class="nav-item">
+  <a class="nav-link" href="#0" data-no="5">Whoosh</a>
+  <div class="circle"></div>
+</li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#0" data-no="4">Kesimpulan</a>
+                        <div class="circle"></div>
+                      </li>
+                      <li class="nav-item">
+  <a class="nav-link" href="#0" data-no="6">Sumber</a>
+  <div class="circle"></div>
+</li>
+
+                    </ul>
+                  </div>
+              </nav>
+            </div>
+          </div>          
+        </div>        
+      </div>      
+      
+      <div class="container-fluid tm-content-container">
+        <ul class="cd-hero-slider mb-0 py-5">
+          <!-- HOME -->
+          <li class="px-3" data-page-no="1">
+            <div class="page-width-1 page-left">
+
+              <div class="d-flex position-relative tm-border-top tm-border-bottom intro-container">
+                <div class="intro-left tm-bg-dark">
+                  <h2 class="mb-4">Welcome to Our Website!</h2>
+                  <p class="mb-4">
+                  Kami, Aldo Hu (12.2/3) dan Jonathan Alexander (12.2/15), mengerjakan tugas ini sebagai bagian dari Penilaian Akhir Semester (PAS). Materi yang kami bahas adalah bagaimana pembangunan Bandung Technopolis dan Kereta Cepat memicu urbanisasi serta perubahan tata guna lahan di Bandung.
+
+Dalam tugas ini, kami diminta menganalisis dampak pembangunan tersebut, kaitannya dengan Revolusi Industri 4.0 dan Masyarakat 5.0, serta pengaruhnya terhadap kesejahteraan penduduk. Tugas ini membantu kami memahami perubahan yang terjadi di Bandung akibat perkembangan teknologi dan infrastruktur modern.
+                  </p>
+                </div>
+
+                <div class="intro-right">
+                  <img src="img/Technopolis map ITB.png" alt="Image" class="img-fluid intro-img-1">
+                  <img src="img/Whoosh Map bdg.png" alt="Image" class="img-fluid intro-img-2">
+                </div>
+
+                <div class="circle intro-circle-1"></div>
+                <div class="circle intro-circle-2"></div>
+                <div class="circle intro-circle-3"></div>
+                <div class="circle intro-circle-4"></div>
+              </div>
+
+              <div class="text-center">
+                <a href="#0" data-page-no="2" class="btn btn-primary tm-intro-btn tm-page-link">
+                  View Gallery
+                </a>
+              </div>            
+
+            </div>            
+          </li>
+
+          <!-- GALLERY -->
+          <li data-page-no="2">
+            <div class="mx-auto position-relative gallery-container">
+              <div class="circle intro-circle-1"></div>
+              <div class="circle intro-circle-2"></div>
+
+              <div class="mx-auto tm-border-top gallery-slider">
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/technopolis 4.jpeg" alt="Image">
+                    <figcaption><div><p>Bandung Technapolis</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/technopolis 3.jpeg" alt="Image">
+                    <figcaption><div><p>ITB Innovation Park</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/interior technopolis.jpg" alt="Image">
+                    <figcaption><div><p>Interior Technopolis</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/grand opening technapolis.jpeg" alt="Image">
+                    <figcaption><div><p>Grand Opening Technopolis</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/whoosh bandung.jpg" alt="Image">
+                    <figcaption><div><p>Whoosh Bandung</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/whoosh bandung 3.jpeg" alt="Image">
+                    <figcaption><div><p>Kunjungan Pak Jokowi</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/whoosh bandung 2.jpg" alt="Image">
+                    <figcaption><div><p>Whoosh Bandung</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/Bu Anggel.jpg" alt="Image">
+                    <figcaption><div><p>Bu Anggel</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+                <figure class="effect-julia item">
+                    <img class="gallery-item" src="img/Huhu & Jolex.jpg" alt="Image">
+                    <figcaption><div><p>The Creator</p></div><a href="#">View more</a></figcaption>
+                </figure>
+
+              </div>
+            </div>
+          </li>
+
+          <!-- ABOUT -->
+<!-- ABOUT 1 -->
+<li data-page-no="3" class="px-3">
+
+  <div class="position-relative page-width-1 page-right tm-border-top tm-border-bottom">
+
+    <div class="circle intro-circle-1"></div>
+    <div class="circle intro-circle-2"></div>
+    <div class="circle intro-circle-3"></div>
+    <div class="circle intro-circle-4"></div>
+
+    <div class="tm-bg-dark content-pad">
+     <h2 class="mb-4 about-title">About our company</h2>
+
+<p class="about-text mb-4 fade-text">
+</p>
+
+
+      <button id="prevAbout" class="arrow-about left-about">&#10094;</button>
+      <button id="nextAbout" class="arrow-about right-about">&#10095;</button>
+
+    </div>
+  </div>
+
+</li>
+          <!-- CONTACT (KESIMPULAN) -->
+<li data-page-no="4" class="px-3">
+  <div class="position-relative page-width-1 page-right tm-border-top tm-border-bottom">
+
+    <div class="circle intro-circle-1"></div>
+    <div class="circle intro-circle-2"></div>
+    <div class="circle intro-circle-3"></div>
+    <div class="circle intro-circle-4"></div>
+
+    <div class="tm-bg-dark content-pad">
+      <h2 class="mb-4">Kesimpulan</h2>
+
+      <p class="fade-text mb-4">
+        Pembangunan Bandung Technopolis dan Kereta Cepat Whoosh memberikan dampak besar terhadap 
+        urbanisasi serta perubahan tata guna lahan di Bandung. Infrastruktur modern ini menjadi 
+        pendorong munculnya kawasan komersial baru, meningkatnya nilai tanah, dan berkembangnya 
+        pusat ekonomi teknologi.  
+        <br><br>
+        Melalui penerapan prinsip Industri 4.0 dan visi Masyarakat 5.0, pembangunan ini diharapkan 
+        menciptakan kota yang lebih cerdas, efisien, dan manusiawi—dengan mobilitas cepat, layanan 
+        digital terintegrasi, serta peningkatan kesejahteraan masyarakat Bandung.
+      </p>
+
+    </div>
+  </div>
+</li>
+<!-- ABOUT 2 -->
+<li data-page-no="5" class="px-3">
+
+  <div class="position-relative page-width-1 page-right tm-border-top tm-border-bottom">
+
+    <div class="circle intro-circle-1"></div>
+    <div class="circle intro-circle-2"></div>
+    <div class="circle intro-circle-3"></div>
+    <div class="circle intro-circle-4"></div>
+
+    <div class="tm-bg-dark content-pad">
+      <h2 class="mb-4 about-title-2">Kereta Cepat Whoosh dan Dampaknya di Bandung</h2>
+
+
+
+      <p class="about-text-2 mb-4 fade-text">
+        Kereta Cepat Whoosh menjadi bagian penting dalam perkembangan Bandung Raya.
+      </p>
+
+      <button id="prevAbout2" class="arrow-about left-about">&#10094;</button>
+      <button id="nextAbout2" class="arrow-about right-about">&#10095;</button>
+
+    </div>
+  </div>
+
+</li>
+<!-- SUMBER -->
+<li data-page-no="6" class="px-3">
+  <div class="position-relative page-width-1 page-right tm-border-top tm-border-bottom">
+
+    <div class="circle intro-circle-1"></div>
+    <div class="circle intro-circle-2"></div>
+    <div class="circle intro-circle-3"></div>
+    <div class="circle intro-circle-4"></div>
+
+    <div class="tm-bg-dark content-pad">
+      <h2 class="mb-4">Daftar Sumber</h2>
+
+      <p class="fade-text mb-4">
+        Berikut adalah sumber-sumber yang digunakan dalam pembuatan analisis Bandung Technopolis 
+        dan Kereta Cepat Whoosh:
+      </p>
+<p><a href="https://dkst.itb.ac.id/itb-innovation-park-bandung-technopolis-resmi-beroperasi/" target="_blank">https://dkst.itb.ac.id/itb-innovation-park-bandung-technopolis-resmi-beroperasi/</a></p>
+
+<p><a href="https://deskjabar.pikiran-rakyat.com/jabar/pr-1138985239/ada-apa-saja-di-bandung-technopolis-akan-dilengkapi-2-danau-besar-seluas-30-hektar?page=all" target="_blank">https://deskjabar.pikiran-rakyat.com/.../technopolis?page=all</a></p>
+
+<p><a href="https://ejournal.brin.go.id/jissh/article/download/9155/7017/26484" target="_blank">https://ejournal.brin.go.id/jissh/article/download/9155/7017/26484</a></p>
+
+<p><a href="https://openjicareport.jica.go.jp/pdf/12235404_01.pdf" target="_blank">https://openjicareport.jica.go.jp/pdf/12235404_01.pdf</a></p>
+
+<p><a href="https://repo.unwim.ac.id/1140/1/TA_Meitri%20Abdi%20Pertiwi.pdf" target="_blank">https://repo.unwim.ac.id/1140/1/TA_Meitri%20Abdi%20Pertiwi.pdf</a></p>
+
+<p><a href="https://digilib.itb.ac.id/assets/files/2021/MjAyMSBUQSBQUCBGRVJE SUFOIEZBVVpJIEhFTkRSSUFXQU5fQkFCIDMucGRm.pdf" target="_blank">https://digilib.itb.ac.id/.../Dokumen_ITB.pdf</a></p>
+
+
+
+
+      <div class="container-fluid">
+        <footer class="row mx-auto tm-footer">
+          <div class="col-md-6 px-0"></div>
+          <div class="col-md-6 px-0 tm-footer-right"></div>
+        </footer>
+      </div>
+  </li>
+
+    <!-- Preloader -->
+    <div id="loader-wrapper">
+      <div id="loader"></div>
+      <div class="loader-section section-left"></div>
+      <div class="loader-section section-right"></div>
+    </div>
+
+<!-- JS -->
+<script src="js/jquery-3.5.1.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/slick.js"></script>
+<script src="js/templatemo-script.js"></script>
+
+<script>
+
+  /* === ABOUT SLIDE === */
+  const aboutSlides = [
+  {
+    title: "Bandung Technopolis – Kawasan Teknologi Baru",
+    text: `Bandung Technopolis merupakan proyek pengembangan kawasan teknologi di Gedebage yang dirancang 
+           sebagai pusat inovasi, riset, dan industri digital. Pembangunannya memicu urbanisasi karena 
+           menarik tenaga kerja terampil, mahasiswa, dan investor yang ingin berkembang di sektor teknologi modern.`
+  },
+  {
+    title: "Latar Belakang Pembangunan Technopolis",
+    text: `Pembangunan dimulai sejak 2015 sebagai bagian dari Smart City Bandung. Kawasan ini diarahkan 
+           untuk mendukung perkembangan Revolusi Industri 4.0 melalui penerapan IoT, AI, big data, dan otomatisasi.`
+  },
+  {
+    title: "Dampak terhadap Tata Guna Lahan",
+    text: `Wilayah Gedebage yang sebelumnya berupa area pertanian berubah menjadi kawasan komersial, pusat pendidikan, 
+           perkantoran teknologi, dan infrastruktur publik. Harga tanah melonjak 30–50% dalam beberapa tahun terakhir.`
+  },
+  {
+    title: "Ekosistem Teknologi Industri 4.0",
+    text: `Bandung Technopolis akan menjadi ekosistem startup digital, riset robotika, cloud computing, AI, serta inovasi akademik 
+           yang terhubung dengan perguruan tinggi seperti ITB.`
+  },
+  {
+    title: "Kaitan dengan Masyarakat 5.0",
+    text: `Kawasan ini dirancang untuk meningkatkan kualitas hidup melalui smart public services, transportasi cerdas, dan 
+           teknologi yang berorientasi pada manusia sesuai konsep Society 5.0.`
+  }
+];
+
+let aboutIndex = 0;
+const aboutTitle = document.querySelector(".about-title");
+const aboutText = document.querySelector(".about-text");
+// Tambahkan baris ini
+aboutTitle.innerHTML = aboutSlides[0].title;
+aboutText.innerHTML = aboutSlides[0].text;
+
+document.getElementById("nextAbout").onclick = () => changeAboutSlide(true);
+document.getElementById("prevAbout").onclick = () => changeAboutSlide(false);
+
+function changeAboutSlide(next = true) {
+  aboutTitle.classList.add("fade-out");
+  aboutText.classList.add("fade-out");
+
+  setTimeout(() => {
+    aboutIndex = next
+      ? (aboutIndex + 1) % aboutSlides.length
+      : (aboutIndex - 1 + aboutSlides.length) % aboutSlides.length;
+
+    aboutTitle.innerHTML = aboutSlides[aboutIndex].title;
+    aboutText.innerHTML = aboutSlides[aboutIndex].text;
+
+    aboutTitle.classList.remove("fade-out");
+    aboutText.classList.remove("fade-out");
+  }, 450);
+}
+
+
+/* === ABOUT SLIDE 2 (WHOOSH) === */
+const aboutSlides2 = [
+  {
+    title: "Kereta Cepat Whoosh – Transportasi Modern",
+    text: `Whoosh mempercepat mobilitas Jakarta–Bandung dalam 36–45 menit dan memicu urbanisasi besar 
+           di kawasan Bandung Timur terutama sekitar Tegalluar.`
+  },
+  {
+    title: "Sejarah dan Pembangunan",
+    text: `Proyek ini dibangun sejak 2018 hingga 2023 melalui kerja sama Indonesia–Tiongkok, 
+           dilengkapi depo, jalan akses, terminal terpadu, dan rencana kawasan TOD.`
+  },
+  {
+    title: "Dampak pada Tata Guna Lahan",
+    text: `Kenaikan nilai tanah 40–80% terjadi di sekitar Tegalluar dan Bojongsoang. Banyak muncul 
+           hunian vertikal, ruko, dan pusat bisnis baru akibat tingginya arus urbanisasi.`
+  },
+  {
+    title: "Teknologi Industri 4.0 pada Whoosh",
+    text: `Whoosh menggunakan IoT untuk pemantauan kereta, sistem kendali otomatis, predictive maintenance, 
+           dan sistem tiket digital yang sepenuhnya modern.`
+  },
+  {
+    title: "Konsep Masyarakat 5.0",
+    text: `Whoosh mendukung mobilitas cepat, aman, dan efisien sehingga meningkatkan kualitas hidup, 
+           mengurangi kemacetan, dan mendorong pertumbuhan ekonomi Bandung Raya.`
+  }
+];
+
+let aboutIndex2 = 0;
+const aboutTitle2 = document.querySelector(".about-title-2");
+const aboutText2 = document.querySelector(".about-text-2");
+
+document.getElementById("nextAbout2").onclick = () => changeAboutSlide2(true);
+document.getElementById("prevAbout2").onclick = () => changeAboutSlide2(false);
+
+function changeAboutSlide2(next = true) {
+  aboutTitle2.classList.add("fade-out");
+  aboutText2.classList.add("fade-out");
+
+  setTimeout(() => {
+    aboutIndex2 = next
+      ? (aboutIndex2 + 1) % aboutSlides2.length
+      : (aboutIndex2 - 1 + aboutSlides2.length) % aboutSlides2.length;
+
+    aboutTitle2.innerHTML = aboutSlides2[aboutIndex2].title;
+    aboutText2.innerHTML = aboutSlides2[aboutIndex2].text;
+
+    aboutTitle2.classList.remove("fade-out");
+    aboutText2.classList.remove("fade-out");
+  }, 450);
+}
+</script>
+
+<script>
+  /* === CLICK GAMBAR UNTUK MODAL === */
+  $(".gallery-item").click(function () {
+    $("#modalImage").attr("src", $(this).attr("src"));
+    $("#imageModal").modal("show");
+  });
+</script>
+
+
+
+
+
+<!-- IMAGE MODAL (Bootstrap 4 Compatible) -->
+<div class="modal fade" id="imageModal" tabindex="-1" role="dialog">
+  <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+    <div class="modal-content bg-transparent border-0">
+      <img id="modalImage" class="img-fluid rounded" src="" alt="">
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>
